@@ -112,6 +112,7 @@ the forest, the trees, and all the levels of detail in between.
 # Marketplace
 * [Rein](http://reinproject.org/) Decentralized professional services market
 * [Ribbit.me](http://ribbit.me/) Loyalty solution based on blockchain
+* [NanoStack](https://api.nano-labs.io) Cross-chain execution API for native token swaps across 80+ chains
 
 # Energy
 * [GridSingularity](http://gridsingularity.com/) Decentralized energy data exchange platform
